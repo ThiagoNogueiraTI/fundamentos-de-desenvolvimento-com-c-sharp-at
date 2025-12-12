@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Thiago\\source\\repos\\Ex12\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BD441525-44B7-4501-9669-32A9FA7E17EE}|Ex12.csproj|c:\\users\\thiago\\source\\repos\\ex12\\markdownformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD441525-44B7-4501-9669-32A9FA7E17EE}|Ex12.csproj|solutionrelative:markdownformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD441525-44B7-4501-9669-32A9FA7E17EE}|Ex12.csproj|c:\\users\\thiago\\source\\repos\\ex12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD441525-44B7-4501-9669-32A9FA7E17EE}|Ex12.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD441525-44B7-4501-9669-32A9FA7E17EE}|Ex12.csproj|c:\\users\\thiago\\source\\repos\\ex12\\contatoformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD441525-44B7-4501-9669-32A9FA7E17EE}|Ex12.csproj|solutionrelative:contatoformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD441525-44B7-4501-9669-32A9FA7E17EE}|Ex12.csproj|c:\\users\\thiago\\source\\repos\\ex12\\tabelaformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD441525-44B7-4501-9669-32A9FA7E17EE}|Ex12.csproj|solutionrelative:tabelaformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD441525-44B7-4501-9669-32A9FA7E17EE}|Ex12.csproj|c:\\users\\thiago\\source\\repos\\ex12\\rawtextformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD441525-44B7-4501-9669-32A9FA7E17EE}|Ex12.csproj|solutionrelative:rawtextformatter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD441525-44B7-4501-9669-32A9FA7E17EE}|Ex12.csproj|c:\\users\\thiago\\source\\repos\\ex12\\contato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD441525-44B7-4501-9669-32A9FA7E17EE}|Ex12.csproj|solutionrelative:contato.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BD441525-44B7-4501-9669-32A9FA7E17EE}|Ex12.csproj|c:\\users\\thiago\\source\\repos\\ex12\\arquivo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BD441525-44B7-4501-9669-32A9FA7E17EE}|Ex12.csproj|solutionrelative:arquivo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RawTextFormatter.cs",
+              "DocumentMoniker": "C:\\Users\\Thiago\\source\\repos\\Ex12\\RawTextFormatter.cs",
+              "RelativeDocumentMoniker": "RawTextFormatter.cs",
+              "ToolTip": "C:\\Users\\Thiago\\source\\repos\\Ex12\\RawTextFormatter.cs",
+              "RelativeToolTip": "RawTextFormatter.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T21:22:23.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "TabelaFormatter.cs",
+              "DocumentMoniker": "C:\\Users\\Thiago\\source\\repos\\Ex12\\TabelaFormatter.cs",
+              "RelativeDocumentMoniker": "TabelaFormatter.cs",
+              "ToolTip": "C:\\Users\\Thiago\\source\\repos\\Ex12\\TabelaFormatter.cs",
+              "RelativeToolTip": "TabelaFormatter.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T21:20:11.588Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MarkdownFormatter.cs",
+              "DocumentMoniker": "C:\\Users\\Thiago\\source\\repos\\Ex12\\MarkdownFormatter.cs",
+              "RelativeDocumentMoniker": "MarkdownFormatter.cs",
+              "ToolTip": "C:\\Users\\Thiago\\source\\repos\\Ex12\\MarkdownFormatter.cs",
+              "RelativeToolTip": "MarkdownFormatter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T21:16:46.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ContatoFormatter.cs",
+              "DocumentMoniker": "C:\\Users\\Thiago\\source\\repos\\Ex12\\ContatoFormatter.cs",
+              "RelativeDocumentMoniker": "ContatoFormatter.cs",
+              "ToolTip": "C:\\Users\\Thiago\\source\\repos\\Ex12\\ContatoFormatter.cs",
+              "RelativeToolTip": "ContatoFormatter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T21:14:22.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Arquivo.cs",
+              "DocumentMoniker": "C:\\Users\\Thiago\\source\\repos\\Ex12\\Arquivo.cs",
+              "RelativeDocumentMoniker": "Arquivo.cs",
+              "ToolTip": "C:\\Users\\Thiago\\source\\repos\\Ex12\\Arquivo.cs",
+              "RelativeToolTip": "Arquivo.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAADcAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T21:13:54.568Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Contato.cs",
+              "DocumentMoniker": "C:\\Users\\Thiago\\source\\repos\\Ex12\\Contato.cs",
+              "RelativeDocumentMoniker": "Contato.cs",
+              "ToolTip": "C:\\Users\\Thiago\\source\\repos\\Ex12\\Contato.cs",
+              "RelativeToolTip": "Contato.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T21:13:28.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Thiago\\source\\repos\\Ex12\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Thiago\\source\\repos\\Ex12\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAhwCwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-09T21:13:07.369Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
